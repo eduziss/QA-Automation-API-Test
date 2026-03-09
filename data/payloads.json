@@ -1,0 +1,15 @@
+{
+  "login_valid": {
+    "email": "eve.holt@reqres.in",
+    "password": "cityslicka"
+  },
+
+  "login_invalid": {
+    "email": "peter@klaven"
+  },
+
+  "create_user": {
+    "name": "Eduardo",
+    "job": "QA Engineer"
+  }
+}
